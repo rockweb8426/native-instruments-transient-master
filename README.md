@@ -66,3 +66,4 @@ No. It runs at zero latency, so you can monitor through it while recording witho
 Transient Master is a product of Native Instruments. Windows is a trademark of Microsoft Corporation. All other product names belong to their respective owners.
 
 <!-- m:fddfc69f6a -->
+
